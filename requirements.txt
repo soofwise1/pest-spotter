@@ -1,0 +1,9 @@
+torch
+torchvision
+streamlit
+pillow
+
+# Only needed for export_web.py
+numpy
+onnx
+onnxscript

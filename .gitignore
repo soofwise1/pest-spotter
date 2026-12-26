@@ -1,0 +1,13 @@
+# Downloaded photos belong to other people, so they stay off GitHub
+photos/
+download.tmp
+test.jpg
+
+# Made by training and exporting
+pest_model.pt
+model.onnx
+model.bin
+
+# Python
+.venv/
+__pycache__/
